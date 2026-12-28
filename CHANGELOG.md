@@ -2,6 +2,13 @@
 
 All notable changes to this plugin, generated from the commit history. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.3.1](https://github.com/koterplugins/koter-superpowers/compare/v1.3.0...v1.3.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **openai:** declare the OAuth endpoints in the package ([c57226e](https://github.com/koterplugins/koter-superpowers/commit/c57226ef8a15898c2d79a192f9de34ed47d4cab5))
+
 ## [1.3.0](https://github.com/koterplugins/koter-superpowers/compare/v1.2.1...v1.3.0) (2026-12-28)
 
 
