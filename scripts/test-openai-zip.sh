@@ -37,7 +37,12 @@ jq -e --arg url "https://api.koter.app/mcp-user/chatgpt" '
   .["$schema"] == "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json"
   and (.mcpServers | keys) == ["koter"]
   and .mcpServers.koter.type == "streamable-http" and .mcpServers.koter.url == $url
-  and .mcpServers.koter.extensions["com.openai"].auth == {type: "oauth", client: {mode: "cimd"}}
+  and .mcpServers.koter.extensions["com.openai"].auth == {
+    type: "oauth",
+    authorizationUrl: "https://koter.app/oauth/authorize",
+    tokenUrl: "https://api.koter.app/oauth/token",
+    client: {mode: "cimd"}
+  }
 ' "$pkg/mcp.json" > /dev/null || fail "mcp.json does not point to the Koter server with OAuth (CIMD)"
 
 jq -e '.extensions["com.openai"].review.test_cases
