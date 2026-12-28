@@ -25,8 +25,9 @@ jq '{
     url: "https://api.koter.app/mcp-user/chatgpt",
     extensions: {"com.openai": {auth: {
       type: "oauth",
-      authorizationUrl: "https://koter.app/oauth/authorize",
+      authorizationUrl: "https://koter.app/oauth/authorize?resource=https%3A%2F%2Fapi.koter.app%2Fmcp-user%2Fchatgpt",
       tokenUrl: "https://api.koter.app/oauth/token",
+      resource: "https://api.koter.app/mcp-user/chatgpt",
       client: {mode: "cimd"}
     }}}
   }))
