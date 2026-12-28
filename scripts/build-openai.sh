@@ -23,7 +23,12 @@ jq '{
   mcpServers: (.mcpServers | map_values({
     type: "streamable-http",
     url: "https://api.koter.app/mcp-user/chatgpt",
-    extensions: {"com.openai": {auth: {type: "oauth", client: {mode: "cimd"}}}}
+    extensions: {"com.openai": {auth: {
+      type: "oauth",
+      authorizationUrl: "https://koter.app/oauth/authorize",
+      tokenUrl: "https://api.koter.app/oauth/token",
+      client: {mode: "cimd"}
+    }}}
   }))
 }' "$plugin/.mcp.json" > "$stage/mcp.json"
 
