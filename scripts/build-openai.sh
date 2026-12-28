@@ -10,6 +10,7 @@ stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT
 
 cp -R "$plugin/skills" "$plugin/assets" "$stage/"
+node scripts/openai-skills.mjs "$stage/skills"
 
 jq --slurpfile openai scripts/openai-extension.json '{
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
@@ -21,7 +22,7 @@ jq '{
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   mcpServers: (.mcpServers | map_values({
     type: "streamable-http",
-    url,
+    url: "https://api.koter.app/mcp-user/chatgpt",
     extensions: {"com.openai": {auth: {type: "oauth", client: {mode: "cimd"}}}}
   }))
 }' "$plugin/.mcp.json" > "$stage/mcp.json"
