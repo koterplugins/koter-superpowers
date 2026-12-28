@@ -2,6 +2,13 @@
 
 All notable changes to this plugin, generated from the commit history. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.3.2](https://github.com/koterplugins/koter-superpowers/compare/v1.3.1...v1.3.2) (2026-12-28)
+
+
+### Bug Fixes
+
+* **openai:** send the ChatGPT route to the consent screen ([652e47f](https://github.com/koterplugins/koter-superpowers/commit/652e47fa7c01fc21d0d28c7e7547dfdf0f8a7da6))
+
 ## [1.3.1](https://github.com/koterplugins/koter-superpowers/compare/v1.3.0...v1.3.1) (2026-12-28)
 
 
