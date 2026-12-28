@@ -2,6 +2,13 @@
 
 All notable changes to this plugin, generated from the commit history. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.3.0](https://github.com/koterplugins/koter-superpowers/compare/v1.2.1...v1.3.0) (2026-12-28)
+
+
+### Features
+
+* **openai:** ship the ChatGPT package without health insurance quotes ([c0694b9](https://github.com/koterplugins/koter-superpowers/commit/c0694b9dbf3c20ba9fa5961944a46517e1d6129b))
+
 ## [1.2.1](https://github.com/koterplugins/koter-superpowers/compare/v1.2.0...v1.2.1) (2026-11-27)
 
 
